@@ -14,7 +14,7 @@ The tunnel's public URL is printed when the server starts.
 
 ```sh
 make install
-USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN venv/bin/python -m pyngrokexampleflask.server
+USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN .venv/bin/python -m pyngrokexampleflask.server
 ```
 
 To instead run it in a container built from the [`pyngrok` Docker image](https://hub.docker.com/r/alexdlaird/pyngrok),
